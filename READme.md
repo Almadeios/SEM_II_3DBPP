@@ -4,6 +4,9 @@
  * (De ocurrir un error ejecutar "Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process")
  * Instalar los requerimientos: "pip install -r requirements.txt"
 
+# Para poder ejecutar el programa se necesita los datasets que puedes encontrar en el siguiente link:
+* "https://drive.google.com/drive/folders/1TibQqFfzugui1gBI_wIcW6H6CzF_cIwj"
+
 # Para el uso del algoritmo heuristico secuencial 
  Para el dataset Blockout
  * python SECUENCIAL\Pruebas_Blockout\secuencial.py               (Esto ejecuta el algorimo)
